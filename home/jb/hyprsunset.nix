@@ -6,7 +6,7 @@
         settings = {
             profile = [
                 { time = "7:30";  identity = true; }
-                { time = "20:00"; temperature = 4000; gamma = 0.9; }
+                { time = "22:00"; temperature = 4000; gamma = 0.9; }
             ];
         };
     };
