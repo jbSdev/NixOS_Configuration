@@ -25,7 +25,7 @@
             "github.com" = {
                 hostname = "github.com";
                 user = "git";
-                identityFile = "/home/jb/.ssh/github";
+                identityFile = "/home/jb/.ssh/immurok-github.pub";
                 identitiesOnly = true;
             };
         };
