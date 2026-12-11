@@ -6,14 +6,16 @@
 	
 		# SSH
 		# services.openssh.enable = true;
-		# services.openssh = {
-		# 	enable = true;
+		services.openssh = {
+			enable = true;
+            openFirewall = false;
 		# 	ports = [ 12023 ];
 		# 	settings = {
 		# 		PasswordAuthentication = true;
 		# 		AllowUsers = [ "jb" ];
 		# 	};
-		# };
+		};
+        networking.firewall.interfaces.virbr0.allowedTCPPorts = [ 22 ];
 
 		# GPG
 		services.pcscd.enable = true;
