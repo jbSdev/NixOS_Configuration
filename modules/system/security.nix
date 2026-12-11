@@ -26,7 +26,7 @@
 		};
 
         sops = {
-            defaultSopsFile = ../../../secrets.yaml;
+            defaultSopsFile = ../../secrets.yaml;
             defaultSopsFormat = "yaml";
             age.keyFile = "/home/jb/.config/sops/age/keys.txt";
 
