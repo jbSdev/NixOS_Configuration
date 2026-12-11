@@ -278,6 +278,15 @@ in
                     position = "0, -20";
                     color = "rgb(0,0,0)";
                 }
+                {
+                    monitor = "";
+                    text = "cmd[update:30000] echo $(cat /sys/class/power_supply/BAT0/capacity)%";
+                    text_align = "center";
+                    halign = "right";
+                    valign = "top";
+                    position = "-20, -20";
+                    color = "rgb(0,0,0)";
+                }
             ];
         };
     };
