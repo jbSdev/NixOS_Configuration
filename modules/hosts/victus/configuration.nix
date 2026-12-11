@@ -20,6 +20,7 @@
             self.nixosModules.nixVM
             self.nixosModules.GPUPassthrough
             self.nixosModules.nixImmurok
+            self.nixosModules.HomeLab
 		];
 
 		modules.hyprland.enable = true;
